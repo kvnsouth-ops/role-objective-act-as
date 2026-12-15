@@ -7,7 +7,7 @@ Chạy lại: `python3 make_video.py` → `out/nha-tho-lon-reel.mp4` (cần pyth
 | Thời gian | Cảnh | Chữ |
 |---|---|---|
 | 0–2,4s | clip `push.mov` tiến vào mặt tiền | "Noel này · đi Nhà thờ Lớn chưa?" |
-| 2,4–4,8s | clip `wide.mp4` toàn cảnh | 40 Nhà Chung, Hoàn Kiếm |
+| 2,4–4,8s | clip `wide.mp4` toàn cảnh | 📍 40 Nhà Chung · HOÀN KIẾM |
 | 4,8–7,2s | ảnh mặt tiền, ảnh hang đá | Noel đã lên đèn rồi nè / hang đá năm nay xinh xỉu |
 | 7,2–9,6s | clip `pan.mp4` nhóm bạn chụp ảnh | hội bạn thân check-in |
 | 9,6–12s | 2 ảnh người chụp ảnh | lên đồ là có ảnh đẹp / và một người chụp có tâm |
